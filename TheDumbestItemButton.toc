@@ -1,0 +1,7 @@
+## Interface: 120000, 120001
+## Title: TheDumbestItemButton
+## Author: N
+## Version: 1.0
+## IconTexture: Interface\AddOns\TheDumbestItemButton\Media\icon
+
+TDIB.lua
